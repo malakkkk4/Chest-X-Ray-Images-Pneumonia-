@@ -1,0 +1,14 @@
+# Dataset folders
+train/
+test/
+val/
+chest_xray/
+__MACOSX/
+
+# Trained models
+*.h5
+*.keras
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
